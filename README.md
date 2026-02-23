@@ -64,11 +64,11 @@ Close Rate: 20.0%
 
 ## OOP Concepts Used
 
-- **Encapsulation** — private fields with controlled getters/setters
-- **Enums** — type-safe pipeline stages, no string typos possible
-- **Object modeling** — each prospect is a real object with its own state
-- **Collections** — `List<Prospect>` to manage the full pipeline
-- **Business logic** — follow-up detection using date comparison
+- **Encapsulation**: private fields with controlled getters/setters
+- **Enums**: type-safe pipeline stages, no string typos possible
+- **Object modeling**: each prospect is a real object with its own state
+- **Collections**: `List<Prospect>` to manage the full pipeline
+- **Business logic**: follow-up detection using date comparison
 
 ---
 
