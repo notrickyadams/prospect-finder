@@ -2,7 +2,6 @@
 
 A Java OOP console application that tracks B2B outreach prospects, flags who needs follow-up, and calculates reply and close rates.
 
----
 
 ## What It Does
 
@@ -16,7 +15,7 @@ It lets you:
 
 Think of it as a smart notebook for your outreach — not a CRM, not automation, just clean structured tracking.
 
----
+
 
 ## The Pipeline
 
@@ -25,9 +24,8 @@ Every prospect moves through stages:
 ```
 LEAD_ADDED → EMAIL_SENT → FOLLOW_UP_1 → FOLLOW_UP_2 → REPLIED → MEETING_BOOKED → CLOSED
                                                                                ↘ NOT_INTERESTED
-```
 
----
+
 
 ## Project Structure
 
@@ -40,7 +38,7 @@ ProspectFinder/
 └── Main.java             # Entry point — runs a simulation
 ```
 
----
+
 
 ## How to Run
 
